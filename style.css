@@ -1,0 +1,97 @@
+body {
+    background-color: #454545;
+    color: #af3dff;
+    margin: 40px;
+    padding: 0;
+    font-family: Poppins, sans-serif;
+}
+
+#card {
+    display: flex;
+    flex-direction: row;
+}
+#intro{
+    display: flex;
+    font-size: 40px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+img {
+    width: 80px;
+    height: 200px;
+    border-radius: 30px;;
+    border: white solid 2px;
+
+}
+
+#name {
+    font-size: 40px;
+}
+#bio {
+    margin-top: 20px;
+    padding: 20px;
+    border: #af3dff solid 1px;
+    border-radius: 10px;
+    max-width: 600px;
+    font-size: 17px
+
+}
+
+#record {
+    max-width: 500px;
+    max-height: 500px;
+    display: block;
+    margin: auto;
+    position: relative;
+    z-index: -1;
+    top: -530px;
+}
+
+
+button{
+    color: #461b64;
+    font-size: 12px;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 20px;
+    margin-bottom: 100px;
+}
+#album{
+    background-color: #ffe700;
+    /* position: relative;
+    top: -240px;
+    left: 450px; */
+}
+#playlist{
+    background-color: #4deeea;
+    /* position: relative;
+    top: -90px;
+    left: 460px */
+    margin-left: -70px;
+}
+#related{
+background-color: #3fff00;
+/* position: relative;
+top: -200px;
+left: 450px; */
+}
+
+
+#songs{
+background-color: #fe0000;
+/* position: relative;
+top: -380px;
+left: 170px; */
+margin-right: -70px
+}
+
+#text {
+    border: solid 1px #af3dff; 
+    background-color: #af3dff;
+    color: white;  
+    border-radius: 10px;
+    padding: 10px;
+}
+
+#top {margin-bottom: 30px;}
